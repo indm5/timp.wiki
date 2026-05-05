@@ -21,6 +21,8 @@
 * Client_Kuzmin - Оконный интерфейс и клиентское приложение.
 * Client_Kharitonova - Структура Git, Wiki и многопользовательская работа.
 * Docker_Tarasova - Docker, архитектурные диаграммы и Doxygen.
+<img width="681" height="223" alt="wiki" src="https://github.com/user-attachments/assets/8d475291-c619-4e9f-a2e4-a0bc15913fa0" />
+
 
 
 # Ход работы
