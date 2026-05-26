@@ -44,7 +44,6 @@
 ### Тарасова Ольга:
 
 
-
-
-
+[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
+[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
 
