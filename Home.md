@@ -50,7 +50,9 @@
 * 26.05.2026 - Doxigen
 * 19.05.2026 - Функционал
 
+# Документация 
+[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
+[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
 
-[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
-[стратегия тестирования001.xlsx](https://github.com/user-attachments/files/28256455/001.xlsx)
+[Спецификация требований.docx](https://github.com/user-attachments/files/28322562/default.docx)
 
