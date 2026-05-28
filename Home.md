@@ -56,3 +56,7 @@
 
 [Спецификация требований.docx](https://github.com/user-attachments/files/28322562/default.docx)
 
+[тест-кейс + дефект.xlsx](https://github.com/user-attachments/files/28342839/-.%2B.xlsx)
+[тест-кейс + дефект.xlsx](https://github.com/user-attachments/files/28342839/-.%2B.xlsx)
+
+
